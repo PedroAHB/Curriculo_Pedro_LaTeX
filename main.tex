@@ -11,17 +11,17 @@
 % Pacotes úteis
 \usepackage[utf8]{inputenc} % Para acentuação correta
 \usepackage[T1]{fontenc} % Para codificação de fontes
+\usepackage{lmodern} % Fonte Latin Modern, vetorial e disponível em qualquer tamanho
 \usepackage[portuguese]{babel} % Para hifenização e datas em português
-\usepackage[scale=0.8]{geometry} % Para ajustar as margens e escala
+\usepackage[scale=0.82]{geometry} % Para ajustar as margens e escala
 \usepackage{ragged2e} % Para justificar o texto
-\usepackage{datenumber,fp} % Pacotes úteis para cálculos de data/idade
 
-\usepackage[pdftex,
-	colorlinks=true,
-	urlcolor=cyan,
-	linkcolor=blue,
-	filecolor=blue,
-	citecolor=blue]{hyperref}
+\PassOptionsToPackage{colorlinks=true,urlcolor=cyan}{hyperref} % o moderncv já carrega o hyperref; aqui só definimos as cores dos links
+
+% Evita título de seção sozinho no fim da página (versão mínima do pacote needspace)
+\makeatletter
+\newcommand{\needspace}[1]{\par\penalty-100\begingroup\dimen@=#1\relax\dimen@ii=\pagegoal\advance\dimen@ii-\pagetotal\ifdim\dimen@>\dimen@ii\ifdim\dimen@ii>\z@\vfil\fi\break\fi\endgroup}
+\makeatother
 
 \AtBeginDocument{\setlength{\maketitlenamewidth}{9cm}}
 \AtBeginDocument{\recomputelengths}
@@ -45,10 +45,12 @@
 
 \justify Estudante de Sistemas de Informação na UFVJM com experiência de estágio em segurança da informação, atuando em gestão de identidades e acessos, segurança em nuvem e conscientização contra phishing. Meus estudos e interesses se concentram em blue team, com monitoramento, detecção e resposta a incidentes; em ethical hacking e análise de vulnerabilidades; e em cloud security. Aplico práticas de DevSecOps em projetos próprios e busco contribuir para a proteção de ambientes corporativos, unindo as visões defensiva e ofensiva.
 
+\needspace{4\baselineskip}
 \section{Formação Acadêmica}
 \cventry{Junho 2021 -- Prev. Julho 2027}{Bacharelado em Sistemas de Informação}{}{Universidade Federal dos Vales do Jequitinhonha e Mucuri, UFVJM}{}{}
 
 
+\needspace{4\baselineskip}
 \section{Experiência Profissional}
 
 \cventry{2026}{Analista de Segurança da Informação}{Cognitivo.ai}{Estágio, Remoto}{}{
@@ -65,32 +67,36 @@ Atuei com otimização de sites utilizando HTML e WordPress, com domínio de plu
 }
 
 \cventry{2021 -- 2026}{Freelancer}{Montagem e manutenção de Computadores e Notebooks}{Diamantina - MG}{}{
-Realizo manutenção e reparo de hardware, montagem de computadores, diagnóstico e limpeza de notebooks e desktops, além de aplicar soluções para controle de temperatura e desempenho. Tenho experiência na instalação e configuração de sistemas operacionais e softwares diversos, com amplo domínio em formatação, otimização e recuperação de máquinas.
+Realizei manutenção e reparo de hardware, montagem de computadores, diagnóstico e limpeza de notebooks e desktops, além de aplicar soluções para controle de temperatura e desempenho. Tenho experiência na instalação e configuração de sistemas operacionais e softwares diversos, com amplo domínio em formatação, otimização e recuperação de máquinas.
 }
 
+% a tabela de habilidades não quebra entre páginas
+\needspace{8\baselineskip}
 \section{Habilidades Técnicas}
-\begin{tabular}{@{}ll}
-    \hspace{2.4cm} \textbf{Programação:} & Python, Java, C++, Javascript, C\#, SQL \\
+\begin{tabular}{@{}l@{\hspace{1em}}l}
+    \hspace{2.4cm} \textbf{Programação:} & Python, Java, C++, JavaScript, C\#, SQL \\
     \hspace{2.4cm} \textbf{Sistemas Operacionais:}     & Linux, Windows \\
-    \hspace{2.4cm} \textbf{Desenvolvimento Web:}       & HTML, CSS, Wordpress \\
+    \hspace{2.4cm} \textbf{Desenvolvimento Web:}       & HTML, CSS, WordPress \\
     \hspace{2.4cm} \textbf{Produtividade:}             & Excel, Word, PowerPoint \\
     \hspace{2.4cm} \textbf{Metodologias Ágeis:}        & Scrum, Kanban \\
     \hspace{2.4cm} \textbf{Versionamento de Código:}   & Git, GitHub \\
 
 \end{tabular}
 
+\needspace{4\baselineskip}
 \section{Cursos e Certificações}
 
 \cventry{2026}{Security Engineer e DevSecOps Learning Paths}{TryHackMe}{90h45min}{}{Arquitetura segura, hardening, threat modeling e resposta a incidentes; segurança de pipelines, Infrastructure as Code (IaC) e contêineres.}
 
 \cventry{2026}{Ethical Hacker}{Cisco Networking Academy}{70h, \href{https://www.credly.com/badges/dc0e4224-0c9b-482d-85f4-d558a650f6fc/public_url}{credencial}}{}{Escopo, coleta de informações, varredura e análise de vulnerabilidades, exploração de redes e aplicações, pós-exploração e relatórios de mitigação.}
 
-\cventry{2025}{Google Cybersecurity Professional Certificate}{Coursera}{128h, \href{https://www.credly.com/badges/6ebdb725-8821-421a-8a1f-190a0cba201f/public_url}{credencial}}{}{Segurança da informação, redes, Linux, SQL, análise de ameaças, gestão de riscos, resposta a incidentes e automação com Python.}
-
 \cventry{2026}{Network Technician Career Path}{Cisco Networking Academy}{\href{https://www.credly.com/badges/513d4db8-0df6-4dbb-895c-1d8bf64dd107/public_url}{credencial}}{}{}
 
-\cvitem{2024 -- 2025}{\textbf{Outros cursos:} Excel Completo do Básico ao Avançado (Udemy, 28h30min, 2025); n8n do Básico ao Avançado (Udemy, 5h30min, 2025); Empreendedorismo (Sebrae, 16h, 2024).}
+\cventry{2025}{Google Cybersecurity Professional Certificate}{Coursera}{128h, \href{https://www.credly.com/badges/6ebdb725-8821-421a-8a1f-190a0cba201f/public_url}{credencial}}{}{Segurança da informação, redes, Linux, SQL, análise de ameaças, gestão de riscos, resposta a incidentes e automação com Python.}
 
+\cvitem{2024 -- 2025}{\textbf{Outros cursos:} Excel Completo do Básico ao Avançado (Udemy, 28h30min, 2025); n8n do Básico ao Avançado (Udemy, 5h30min, 2025); Aprender a Empreender (Sebrae, 16h, 2024).}
+
+\needspace{4\baselineskip}
 \section{Projetos}
 
 \cventry{2026}{Guia Cibersegurança}{}{\href{https://pedroahb.github.io/guia-ciberseguranca/}{pedroahb.github.io/guia-ciberseguranca}}{}{
@@ -107,15 +113,17 @@ Realizo manutenção e reparo de hardware, montagem de computadores, diagnóstic
     \end{itemize}
 }
 
+\needspace{4\baselineskip}
 \section{Atividades Extracurriculares e Eventos}
 
-\cventry{2025}{Projeto de Extensão em Blockchain}{UFVJM e ICP Brasil}{abril -- junho}{}{Cursos introdutórios sobre blockchain com foco em aplicações práticas ligadas à ICP Brasil.}
+\cventry{2025}{Projeto de Extensão em Blockchain}{UFVJM e ICP Brasil}{abril -- junho}{}{Cursos introdutórios sobre a blockchain Internet Computer, em parceria com o ICP Brasil, com foco em aplicações práticas.}
 
 \cventry{2024 -- 2025}{Liga Acadêmica Guilda GameDev}{UFVJM}{}{}{Cursos e atividades práticas de desenvolvimento de jogos com C\# e Unity.}
 
 \cventry{2024}{Eventos}{}{}{}{Uai Dev, evento de tecnologia e carreira (8h); Workshop de Matemática e Estatística da Pró-reitoria de Extensão e Cultura da UFVJM (10h).}
 
 
+\needspace{4\baselineskip}
 \section{Idiomas}
 
 \cvitem{Português}{Nativo}
