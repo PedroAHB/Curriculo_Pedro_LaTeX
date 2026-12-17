@@ -2,7 +2,9 @@
 
 # Currículo em LaTeX — Pedro Augusto Hackner Bittencourt
 
-Este repositório contém meu currículo profissional desenvolvido em **LaTeX** através do Overleaf, utilizando a classe **moderncv** (tema *classic*). O projeto é totalmente local, organizado e pronto para compilação com distribuições como MiKTeX ou TeX Live.
+> English version: [Curriculum_Pedro_Latex](https://github.com/PedroAHB/Curriculum_Pedro_Latex)
+
+Este repositório contém meu currículo profissional escrito em **LaTeX** com a classe **moderncv** (tema *classic*), editado no Overleaf e versionado no GitHub. O projeto também está pronto para ser compilado localmente com distribuições como TeX Live ou MiKTeX.
 
 ## Conteúdo
 
@@ -23,7 +25,7 @@ Este repositório contém meu currículo profissional desenvolvido em **LaTeX** 
 ```
 Curriculo_Pedro_LaTeX/
 ├── main.tex        # Documento principal
-├── capa.png        # Foto da capa
+├── capa.png        # Imagem da capa
 └── README.md
 ```
 
@@ -32,7 +34,9 @@ Curriculo_Pedro_LaTeX/
 Antes de iniciar, certifique-se de possuir as seguintes ferramentas instaladas no seu ambiente:
 
 - [Git](https://git-scm.com/) (para realizar a clonagem do repositório).
-- Uma distribuição LaTeX, como [TeX Live](https://tug.org/texlive/) (Linux/Windows), [MiKTeX](https://miktex.org/) (Windows/macOS) ou [MacTeX](https://tug.org/mactex/) (macOS).
+- Uma distribuição LaTeX, como [TeX Live](https://tug.org/texlive/) (Linux/Windows), [MiKTeX](https://miktex.org/) (Windows/macOS/Linux) ou [MacTeX](https://tug.org/mactex/) (macOS).
+
+*As instalações completas do TeX Live e do MacTeX já incluem todos os pacotes usados, e o MiKTeX os baixa automaticamente. Em instalações mínimas, como o TinyTeX, instale os que faltarem; o principal é o `moderncv` (`tlmgr install moderncv`).*
 
 ## Como clonar o repositório
 
