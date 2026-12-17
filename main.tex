@@ -1,6 +1,5 @@
 %%%%%%
 % Pedro Augusto Hackner Bittencourt - Curriculum Vitae
-% Editado usando moderncv (tema classic para cabeçalho)
 %%%%%%
 
 \documentclass[11pt,a4paper]{moderncv} % Document class: moderncv, 11pt font, A4 paper
@@ -30,29 +29,21 @@
 % Informações Pessoais
 \firstname{Pedro Augusto}
 \familyname{Hackner Bittencourt}
-\address{Diamantina - MG}
-\mobile{\href{https://api.whatsapp.com/send?phone=5538992221806} {+55 (38) 9 9222-1806}} 
+\mobile{\href{https://api.whatsapp.com/send?phone=5538992221806} {+55 (38) 9 9222-1806}}
 \email{pedroaugusto626@gmail.com}
+\social[github]{PedroAHB}
+\social[linkedin]{pedrohackner}
 
 % --------------------------------------
 % CONTEÚDO DO CURRÍCULO
 % --------------------------------------
 
 \begin{document}
-\maketitle % Gera o cabeçalho do currículo com as informações pessoais à direita
+\maketitle
 
+\section{Resumo Profissional}
 
-\section{Perfis Online}
-\begin{tabular}{@{}lll}
-    \textbf{GitHub:} & \hspace{0.75cm}\href{https://github.com/PedroAHB}{PedroAHB} & \\
-    \textbf{LinkedIn:} & \hspace{0.75cm}\href{https://www.linkedin.com/in/pedrohackner/}{pedrohackner} & \\
-\end{tabular}
-
-
-\section{Objetivo}
-
-\justify Estudante de Sistemas de Informação com experiência em desenvolvimento de sistemas, automação de processos e suporte técnico. Busco uma posição na área de cibersegurança e infraestrutura de TI, aplicando meus conhecimentos em proteção de dados, redes e computação em nuvem para contribuir com a segurança e eficiência da empresa.
-
+\justify Estudante de Sistemas de Informação na UFVJM com experiência de estágio em segurança da informação, atuando em gestão de identidades e acessos, segurança em nuvem e conscientização contra phishing. Meus estudos e interesses se concentram em blue team, com monitoramento, detecção e resposta a incidentes; em ethical hacking e análise de vulnerabilidades; e em cloud security. Aplico práticas de DevSecOps em projetos próprios e busco contribuir para a proteção de ambientes corporativos, unindo as visões defensiva e ofensiva.
 
 \section{Formação Acadêmica}
 \cventry{Junho 2021 -- Prev. Julho 2027}{Bacharelado em Sistemas de Informação}{}{Universidade Federal dos Vales do Jequitinhonha e Mucuri, UFVJM}{}{}
@@ -60,99 +51,75 @@
 
 \section{Experiência Profissional}
 
-\cventry{2023/1 -- 2023/2}{Gestor de contingência}{FEG}{Remoto - Diamantina - MG}{}{
-Atuei com otimização de sites utilizando HTML e WordPress, com domínio de plugins, hospedagens tradicionais e em nuvem. Acompanhei o ciclo completo de vendas e automatizei tarefas para melhorar a eficiência dos processos. Também realizei análise de dados e serviços para controle de gastos e organização da informação.
+\cventry{2026}{Analista de Segurança da Informação}{Cognitivo.ai}{Estágio, Remoto}{}{
+    \begin{itemize}
+        \item Gerencio o ciclo de vida de identidades e acessos em plataformas corporativas, aplicando o princípio do privilégio mínimo.
+        \item Configuro e administro recursos na AWS e audito controles de autenticação, garantindo a conformidade de MFA e a rotação de credenciais.
+        \item Estruturo e executo campanhas de conscientização e simulação de phishing com Gophish na AWS, da infraestrutura e landing pages aos relatórios de vulnerabilidade.
+        \item Reviso automações de segurança, como o Dependabot, apoio a governança de segurança dos projetos e mantenho a documentação técnica da equipe.
+    \end{itemize}
 }
 
-\cventry{2021 -- Presente}{Freelancer}{Montagem e manutenção de Computadores e Notebooks}{Diamantina - MG}{}{
+\cventry{2023/1 -- 2023/2}{Gestor de contingência}{FEG}{Remoto - Diamantina - MG}{}{
+Atuei com otimização de sites utilizando HTML e WordPress, com domínio de plugins, hospedagens tradicionais e em nuvem. Acompanhei o ciclo completo de vendas e automatizei tarefas para melhorar a eficiência dos processos.
+}
+
+\cventry{2021 -- 2026}{Freelancer}{Montagem e manutenção de Computadores e Notebooks}{Diamantina - MG}{}{
 Realizo manutenção e reparo de hardware, montagem de computadores, diagnóstico e limpeza de notebooks e desktops, além de aplicar soluções para controle de temperatura e desempenho. Tenho experiência na instalação e configuração de sistemas operacionais e softwares diversos, com amplo domínio em formatação, otimização e recuperação de máquinas.
 }
 
-
 \section{Habilidades Técnicas}
-\begin{tabular}{@{}ll} % Duas colunas, alinhadas à esquerda
-    \hspace{2.4cm} \textbf{Linguagens de Programação:} & Python, Java, C++, \\
+\begin{tabular}{@{}ll}
+    \hspace{2.4cm} \textbf{Programação:} & Python, Java, C++, Javascript, C\#, SQL \\
     \hspace{2.4cm} \textbf{Sistemas Operacionais:}     & Linux, Windows \\
     \hspace{2.4cm} \textbf{Desenvolvimento Web:}       & HTML, CSS, Wordpress \\
     \hspace{2.4cm} \textbf{Produtividade:}             & Excel, Word, PowerPoint \\
     \hspace{2.4cm} \textbf{Metodologias Ágeis:}        & Scrum, Kanban \\
     \hspace{2.4cm} \textbf{Versionamento de Código:}   & Git, GitHub \\
-    
+
 \end{tabular}
-
-\newpage
-
 
 \section{Cursos e Certificações}
 
-\cventry{Coursera}{Google Cybersecurity Professional Certificate}{128h}{2025}{}{
+\cventry{2026}{Security Engineer e DevSecOps Learning Paths}{TryHackMe}{90h45min}{}{Arquitetura segura, hardening, threat modeling e resposta a incidentes; segurança de pipelines, Infrastructure as Code (IaC) e contêineres.}
+
+\cventry{2026}{Ethical Hacker}{Cisco Networking Academy}{70h, \href{https://www.credly.com/badges/dc0e4224-0c9b-482d-85f4-d558a650f6fc/public_url}{credencial}}{}{Escopo, coleta de informações, varredura e análise de vulnerabilidades, exploração de redes e aplicações, pós-exploração e relatórios de mitigação.}
+
+\cventry{2025}{Google Cybersecurity Professional Certificate}{Coursera}{128h, \href{https://www.credly.com/badges/6ebdb725-8821-421a-8a1f-190a0cba201f/public_url}{credencial}}{}{Segurança da informação, redes, Linux, SQL, análise de ameaças, gestão de riscos, resposta a incidentes e automação com Python.}
+
+\cventry{2026}{Network Technician Career Path}{Cisco Networking Academy}{\href{https://www.credly.com/badges/513d4db8-0df6-4dbb-895c-1d8bf64dd107/public_url}{credencial}}{}{}
+
+\cvitem{2024 -- 2025}{\textbf{Outros cursos:} Excel Completo do Básico ao Avançado (Udemy, 28h30min, 2025); n8n do Básico ao Avançado (Udemy, 5h30min, 2025); Empreendedorismo (Sebrae, 16h, 2024).}
+
+\section{Projetos}
+
+\cventry{2026}{Guia Cibersegurança}{}{\href{https://pedroahb.github.io/guia-ciberseguranca/}{pedroahb.github.io/guia-ciberseguranca}}{}{
     \begin{itemize}
-        \item Formação iniciante em cibersegurança com foco em fundamentos de segurança da informação, redes, Linux, SQL, análise de ameaças, gestão de riscos, resposta a incidentes e automação de tarefas de segurança com Python.
+        \item Guia público das principais ferramentas de cibersegurança do Kali Linux, organizado em 11 categorias, do reconhecimento (OSINT) à análise de malware, com descrição, comandos e exemplo de uso de cada ferramenta.
+        \item Publicação automatizada com MkDocs e GitHub Actions, com análise estática (CodeQL), varredura de segredos (gitleaks), dependências fixadas e atualizadas pelo Dependabot.
     \end{itemize}
 }
 
-\cventry{Cisco (NetAcad)}{Ethical Hacker}{70 horas}{2026}{}{
+\cventry{2026}{Sistema de Locação}{}{\href{https://github.com/PedroAHB/sistema-locacao}{\mbox{github.com/PedroAHB/sistema-locacao}}}{}{
     \begin{itemize}
-        \item Formação em segurança ofensiva com foco em Ethical Hacking e Pentesting, abrangendo definição de escopo, coleta de informações, vulnerability scanning e assessment, exploração de redes e aplicações, técnicas de pós-exploração e elaboração de relatórios técnicos de mitigação, fundamentos de Cloud, Mobile e IoT Security.
+        \item Sistema de gestão para locadoras de equipamentos, feito em Python, FastAPI e SQLite, que substitui planilhas no controle de clientes, contratos, devoluções, e financeiro.
+        \item Importação de dados de planilhas, exportação em CSV, Excel e PDF, acesso pela rede local e rotina de backup.
     \end{itemize}
 }
-
-\cventry{TryHackMe}{Security Engineer \& DevSecOps Learning Paths}{90h45min}{Maio -- Julho 2026}{}{
-    \begin{itemize}
-        \item \textbf{Security Engineer:} Formação abrangendo os pilares da segurança de sistemas, redes e software, com foco em arquitetura segura, hardening, identificação de ameaças e vulnerabilidades, gestão de riscos, threat modelling e resposta a incidentes na perspectiva de primeiro respondente.
-        \item \textbf{DevSecOps:} Estudo de segurança de pipelines de desenvolvimento, Infrastructure as Code (IaC) e Containerização, com práticas para automação segura da infraestrutura e fortalecimento de workflows de deploy de software.
-    \end{itemize}
-}
-
-\cventry{Sebrae}{Empreendedorismo}{16h}{Junho 2024}{}{
-    \begin{itemize}
-        \item Estudei fundamentos de empreendedorismo, planejamento de negócios e habilidades para gestão e inovação em pequenos projetos.
-    \end{itemize}
-}
-
-\cventry{Udemy}{N8N - Curso Básico ao Avançado}{5h30min}{Outubro 2025}{}{
-    \begin{itemize}
-        \item Estudei os fundamentos do n8n, incluindo sua interface, manipulação de dados em JSON, uso de nodes essenciais, integrações com APIs e ferramentas externas, além de boas práticas de automação e implantação em ambiente self-hosted.
-    \end{itemize}
-}
-
-\cventry{Udemy}{Curso Excel COMPLETO do Básico ao Avançado}{28h30min}{Julho 2025}{}{
-    \begin{itemize}
-        \item Desenvolvi habilidades em fórmulas, automações, gráficos, dashboards e análise de dados com foco em produtividade e uso profissional.
-    \end{itemize}
-}
-
 
 \section{Atividades Extracurriculares e Eventos}
 
-\cventry{Abril 2025 – Junho 2025}{Projeto de Extensão — Blockchain UFVJM e ICP Brasil}{}{}{}{
-    \begin{itemize}
-        \item Participei de cursos introdutórios sobre tecnologias blockchain com foco em aplicações práticas ligadas à ICP Brasil.
-    \end{itemize}
-}
+\cventry{2025}{Projeto de Extensão em Blockchain}{UFVJM e ICP Brasil}{abril -- junho}{}{Cursos introdutórios sobre blockchain com foco em aplicações práticas ligadas à ICP Brasil.}
 
-\cventry{Junho 2024 – Julho 2025}{Liga Acadêmica — Guilda GameDev}{}{}{}{
-    \begin{itemize}
-        \item Participei de cursos e atividades práticas voltadas ao desenvolvimento de jogos digitais com aprendizado na linguagem C\# e Engine Unity.
-    \end{itemize}
-}
+\cventry{2024 -- 2025}{Liga Acadêmica Guilda GameDev}{UFVJM}{}{}{Cursos e atividades práticas de desenvolvimento de jogos com C\# e Unity.}
 
-\cventry{Outubro 2024}{Workshop: Matemática e Estatística}{Pró-reitoria de Extensão e Cultura da UFVJM}{}{}{
-    \begin{itemize}
-        \item Participei de evento com duração de 10 horas, abordando temas de probabilidade, análise de dados e raciocínio lógico.
-    \end{itemize}
-}
-
-\cventry{Outubro 2024}{Uai Dev — Evento de Tecnologia}{}{}{}{
-    \begin{itemize}
-        \item Participei de evento com duração de 8 horas com foco em inovação e desenvolvimento tecnológico, com painéis sobre carreira em tecnologia.
-    \end{itemize}
-}
+\cventry{2024}{Eventos}{}{}{}{Uai Dev, evento de tecnologia e carreira (8h); Workshop de Matemática e Estatística da Pró-reitoria de Extensão e Cultura da UFVJM (10h).}
 
 
 \section{Idiomas}
 
 \cvitem{Português}{Nativo}
 \cvitem{Inglês}{Avançado — Cambridge FCE B2 (Certificado)}
+\cvitem{Alemão}{Básico}
 
 \end{document}

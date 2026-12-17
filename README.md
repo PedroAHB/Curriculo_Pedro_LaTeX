@@ -9,13 +9,13 @@ Este repositório contém meu currículo profissional desenvolvido em **LaTeX** 
 - Arquivo principal: `main.tex`
 - Estrutura baseada em **moderncv**
 - Seções do currículo:
-  - Perfis online
-  - Objetivo profissional
+  - Resumo profissional
   - Formação acadêmica
   - Experiência profissional
   - Habilidades técnicas
   - Cursos e certificações
-  - Atividades extracurriculares
+  - Projetos
+  - Atividades extracurriculares e eventos
   - Idiomas
 
 ## Estrutura de arquivos
